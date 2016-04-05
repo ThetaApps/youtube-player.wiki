@@ -1,0 +1,1 @@
+In `youtube-player` documentation, [YouTube Rewind 2015](https://youtu.be/KK9bwTlAvgo) is used as the example video. It's Video ID is `KK9bwTlAvgo`.
